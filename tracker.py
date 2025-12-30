@@ -164,9 +164,9 @@ def run_detection():
         cv2.putText(frame, f"Flick: {flicked}", (20,80), cv2.FONT_HERSHEY_SIMPLEX, 1, (255,255,255),2)
 
 
-        #if data:
-        #    message = f" choose a format based on data, same will be used in unity "
-        #    sock.sendto(message.encode("utf-8"), (UDP_IP, UDP_PORT))
+        if directed:
+            message = f"Direction: {directed} Flick: {flicked}"
+            sock.sendto(message.encode("utf-8"), (UDP_IP, UDP_PORT))
 
         #    cv2.putText(frame, message, (20, 40),
         #                cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 0, 0), 2)
