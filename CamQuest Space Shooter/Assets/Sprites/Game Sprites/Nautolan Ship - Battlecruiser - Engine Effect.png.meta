@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 7159817fc3a85a347be4abe9576e77e0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_16
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233275f73479dc24c8edb73ce6d5a0c1
+      internalID: -102436639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_17
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dfb88a18822e0444abbe7483576d05c
+      internalID: -679719276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_18
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e821115abbfad0c48b9730546ead2638
+      internalID: 1016931003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_19
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c960631f953c5418914c91022622f5
+      internalID: -388725469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_20
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75eefbbfbe45194419975fe9d60ce6ba
+      internalID: -1803108944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_21
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32b38ea2f04aff4ea769d907ffe67c9
+      internalID: 85281082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_22
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 20
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ef86300941abd47835f4303e4df217
+      internalID: 1346100720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nautolan Ship - Battlecruiser - Engine Effect_23
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 20
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1464682d8c10e40937813e8e60377c
+      internalID: 393796137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Nautolan Ship - Battlecruiser - Engine Effect_0: 1303204745
+      Nautolan Ship - Battlecruiser - Engine Effect_1: 1235245922
+      Nautolan Ship - Battlecruiser - Engine Effect_10: 1755503793
+      Nautolan Ship - Battlecruiser - Engine Effect_11: -196324879
+      Nautolan Ship - Battlecruiser - Engine Effect_12: -1937445189
+      Nautolan Ship - Battlecruiser - Engine Effect_13: 849643462
+      Nautolan Ship - Battlecruiser - Engine Effect_14: 1191591874
+      Nautolan Ship - Battlecruiser - Engine Effect_15: 1333080983
+      Nautolan Ship - Battlecruiser - Engine Effect_16: -102436639
+      Nautolan Ship - Battlecruiser - Engine Effect_17: -679719276
+      Nautolan Ship - Battlecruiser - Engine Effect_18: 1016931003
+      Nautolan Ship - Battlecruiser - Engine Effect_19: -388725469
+      Nautolan Ship - Battlecruiser - Engine Effect_2: -177476035
+      Nautolan Ship - Battlecruiser - Engine Effect_20: -1803108944
+      Nautolan Ship - Battlecruiser - Engine Effect_21: 85281082
+      Nautolan Ship - Battlecruiser - Engine Effect_22: 1346100720
+      Nautolan Ship - Battlecruiser - Engine Effect_23: 393796137
+      Nautolan Ship - Battlecruiser - Engine Effect_3: -2097939988
+      Nautolan Ship - Battlecruiser - Engine Effect_4: -2123740456
+      Nautolan Ship - Battlecruiser - Engine Effect_5: -2106227877
+      Nautolan Ship - Battlecruiser - Engine Effect_6: -172968584
+      Nautolan Ship - Battlecruiser - Engine Effect_7: 1395710735
+      Nautolan Ship - Battlecruiser - Engine Effect_8: 828788800
+      Nautolan Ship - Battlecruiser - Engine Effect_9: -1577357061
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

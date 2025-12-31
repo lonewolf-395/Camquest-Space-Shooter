@@ -1,0 +1,354 @@
+fileFormatVersion: 2
+guid: e8bbeb759e311ab4f80d5a02d39a4061
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_16
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0816cd16da315a5498d76a6a5731ee21
+      internalID: -989919179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_19
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff782b80816c764cb0cbbc54a9cb68f
+      internalID: -1046528693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_21
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 27
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e835797c193344982e8b63510a872b
+      internalID: 494046584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_22
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 23
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42af9186b8d9c0a48a29ba0b193023f8
+      internalID: 1203348910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_23
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 24
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8425a8fefe72d7645b377ea79d9c0da3
+      internalID: 1702101263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_24
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: decd8c9eb31c0014896a56f49b14f9da
+      internalID: 1555342291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_25
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c76b919c563ff834b83444eec19958f3
+      internalID: -1113111398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_26
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 270446e3d6da771499ebef3ea3b1cf81
+      internalID: 722322368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_27
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0812a9aad8bc99848b719fd0a7f36562
+      internalID: 1943216295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nairan - Battlecruiser - Engine_28
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 17
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a784fbcbceead9147a0b6f36cf758f9c
+      internalID: 714592273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Nairan - Battlecruiser - Engine_0: 2120160121
+      Nairan - Battlecruiser - Engine_1: 1206336291
+      Nairan - Battlecruiser - Engine_10: -612928827
+      Nairan - Battlecruiser - Engine_11: -1293361474
+      Nairan - Battlecruiser - Engine_12: 84929722
+      Nairan - Battlecruiser - Engine_13: 747136495
+      Nairan - Battlecruiser - Engine_14: 752214079
+      Nairan - Battlecruiser - Engine_15: 1428760583
+      Nairan - Battlecruiser - Engine_16: -989919179
+      Nairan - Battlecruiser - Engine_17: -748210391
+      Nairan - Battlecruiser - Engine_18: 1084772983
+      Nairan - Battlecruiser - Engine_19: -1046528693
+      Nairan - Battlecruiser - Engine_2: 2053891074
+      Nairan - Battlecruiser - Engine_20: 1644906347
+      Nairan - Battlecruiser - Engine_21: 494046584
+      Nairan - Battlecruiser - Engine_22: 1203348910
+      Nairan - Battlecruiser - Engine_23: 1702101263
+      Nairan - Battlecruiser - Engine_24: 1555342291
+      Nairan - Battlecruiser - Engine_25: -1113111398
+      Nairan - Battlecruiser - Engine_26: 722322368
+      Nairan - Battlecruiser - Engine_27: 1943216295
+      Nairan - Battlecruiser - Engine_28: 714592273
+      Nairan - Battlecruiser - Engine_29: -760496761
+      Nairan - Battlecruiser - Engine_3: 800150153
+      Nairan - Battlecruiser - Engine_4: -829195265
+      Nairan - Battlecruiser - Engine_5: -1960160049
+      Nairan - Battlecruiser - Engine_6: -32990131
+      Nairan - Battlecruiser - Engine_7: -1317564009
+      Nairan - Battlecruiser - Engine_8: 885130097
+      Nairan - Battlecruiser - Engine_9: -1585969182
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

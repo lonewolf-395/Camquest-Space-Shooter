@@ -95,16 +95,48 @@ public class Listener : MonoBehaviour
             udpServer = null;
         }
     }
-    public Vector3 edit= new Vector3 (0.2f,0f,0f);
+    public Vector3 edit= new Vector3 (0.05f,0f,0f);
+    public GameObject Bullet_1;
+    public GameObject Bullet_2;
+    public GameObject Bullet_3;
+    public Transform firepoint;
+    public float FireCooldown=0.5f;
+    private float LastFiredTime=0f;
+
     void Update()
     {
         if (Direction == "Right")
         {
             transform.position+=edit;
+        
         }
         else if (Direction == "Left")
         {
             transform.position-=edit;
+           
+        }
+
+        if (Flick == "Index")
+        {
+            if(Time.time>LastFiredTime+FireCooldown)
+            {
+                Instantiate(Bullet_1,firepoint.position,firepoint.rotation);
+                LastFiredTime=Time.time;
+            }
+        }
+        else if (Flick == "Middle")
+        {
+            if(Time.time>LastFiredTime+FireCooldown){
+                Instantiate(Bullet_2,firepoint.position,firepoint.rotation);
+                LastFiredTime=Time.time;
+            }
+        }
+        else if (Flick == "Ring")
+        {
+            if(Time.time>LastFiredTime+FireCooldown){
+                Instantiate(Bullet_3,firepoint.position,firepoint.rotation);
+                LastFiredTime=Time.time;
+            }
         }
     }
 }

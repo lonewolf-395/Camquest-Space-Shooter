@@ -10,6 +10,7 @@ public class BulletMoving : MonoBehaviour
     void Start()
     {
         rb.velocity = transform.up * speed;
+        Destroy(gameObject,3.0f);
     }
 
     // Update is called once per frame
