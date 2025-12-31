@@ -53,11 +53,11 @@ def detect_direction(hand_landmarks):
 
     direction='Standing'
 
-    if dx > 0.03:
+    if dx > 0.025:
         direction= 'Left'
-    elif dx < -0.03:
+    elif dx < -0.035:
         direction= 'Right'
-    if dy < -0.06 and abs(dy) > abs(dx):
+    if dy < -0.12 and abs(dy) > abs(dx)*1.2:
         direction= 'Standing'
     
     return direction
