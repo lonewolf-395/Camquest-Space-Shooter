@@ -87,7 +87,7 @@ public class Listener : MonoBehaviour
         Cleanup();
     }
 
-    void Cleanup()
+    public void Cleanup()
     {
         if (udpServer != null)
         {

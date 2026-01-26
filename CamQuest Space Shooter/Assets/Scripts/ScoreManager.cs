@@ -26,5 +26,6 @@ public class ScoreManager : MonoBehaviour
     public void resetscore()
     {
         ScoreText.text="0";
+        score=0;
     }
 }

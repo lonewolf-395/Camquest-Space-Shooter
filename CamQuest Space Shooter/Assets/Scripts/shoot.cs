@@ -24,4 +24,13 @@ public class shoot : MonoBehaviour
             Instantiate(bullet,firepoint.position,firepoint.rotation);
         }
     }
+    public GameObject gameManager;
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            var end=gameManager.GetComponent<GameManager>();
+            end.EndGame();
+        }
+    }
 }

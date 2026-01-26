@@ -11,7 +11,7 @@ public class EnemySpawner : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        Invoke("SpawnEnemy", MaxSpawnRateInSeconds);
+        
     }
 
     // Update is called once per frame
@@ -44,5 +44,13 @@ public class EnemySpawner : MonoBehaviour
             SpawnInSeconds=1f;
 
         Invoke("SpawnEnemy", SpawnInSeconds);    
+    }
+    void OnDisable()
+    {
+        CancelInvoke();
+    }
+    void OnEnable()
+    {
+        Invoke("SpawnEnemy", MaxSpawnRateInSeconds);
     }
 }
