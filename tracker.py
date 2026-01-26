@@ -159,7 +159,7 @@ def run_detection():
         directed,flicked = detect_hand_data(frame, hands)
         frame = cv2.flip(frame, 1)
         
-        cv2.rectangle(frame,(10,10), (300,100), (0,0,0),-1)
+        cv2.rectangle(frame,(10,10), (400,100), (0,0,0),-1)
         cv2.putText(frame,f"Direction: {directed}",(20,40),cv2.FONT_HERSHEY_SIMPLEX,1,(255,255,255),2)
         cv2.putText(frame, f"Flick: {flicked}", (20,80), cv2.FONT_HERSHEY_SIMPLEX, 1, (255,255,255),2)
 
